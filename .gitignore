@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+
+# Archives and signing files
+*.ipa
+*.dSYM.zip
+*.p8
+*.p12
+*.mobileprovision
+
+# Local configuration and secrets
+.env
