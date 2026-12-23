@@ -4,6 +4,8 @@ A macOS app that turns the webcam into a mouse. Point with your index finger to 
 
 Built with SwiftUI, AVFoundation, Vision and CoreGraphics. No third-party dependencies. Camera frames are processed on the Mac and never saved.
 
+<img src="docs/demo.gif" width="720" alt="Dragging a window and clicking in the Dock with hand gestures">
+
 ## Gestures
 
 | Gesture | Action |
